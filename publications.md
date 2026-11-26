@@ -9,6 +9,10 @@ show_sidebar: false
 
 {% bibliography --file papers --template scholartemplate --group_by year --group_order descending %}
 
+# Artifacts
+
+{% bibliography --file artifacts --template scholartemplate --group_by year --group_order descending %}
+
 # Talks
 
 {% bibliography --file talks --template scholartemplate --group_by year --group_order descending %}

@@ -52,9 +52,16 @@ livereload: true
 scholar:
   style: /_bibliography/ieee.csl
   locale: en
+  bibliography_group_tag: h3
 
 scholar_papers:
   bibliography: _bibliography/papers.bib
+  style: /_bibliography/ieee.csl
+  sort_by: year
+  order: descending
+
+scholar_artifacts:
+  bibliography: _bibliography/artifacts.bib
   style: /_bibliography/ieee.csl
   sort_by: year
   order: descending
