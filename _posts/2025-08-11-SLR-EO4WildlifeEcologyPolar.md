@@ -9,7 +9,8 @@ hero_height: is-small
 hero_darken: true
 tags: publication
 hide_share_buttons: true
-category: blog
+category: news
+redirect_from: /blog/2025/08/11/SLR-EO4WildlifeEcologyPolar/
 ---
 The extreme conditions of polar and mountain regions foster uniquely adapted wildlife.
 We reviewed 145 SCI-journal publications between 2000 and 2024 and examine how Earth observation is used in wildlife ecology research in these regions.

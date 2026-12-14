@@ -9,7 +9,8 @@ hero_height: is-small
 hero_darken: true
 tags: publication
 hide_share_buttons: true
-category: blog
+category: news
+redirect_from: /blog/2025/04/01/Automated-crevasse-mapping-for-Alpine-glaciers/
 ---
 How can we automatically map glacier crevasses? Our new manuscript explores how Alpine crevasses can be mapped from high-resolution data.
 

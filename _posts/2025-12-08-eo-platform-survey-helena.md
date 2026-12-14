@@ -8,7 +8,8 @@ hero_height: is-small
 hero_darken: true
 tags: publication
 hide_share_buttons: true
-category: blog
+category: news
+redirect_from: /blog/2025/12/08/eo-platform-survey-helena/
 summary: Through this survey we gained insight into the use of different earth observation exploitation platforms that are used for EO data downloading, processing and analyses. Additionally, we retrieved information about the use of different types of EO data, EO sensors used, specific satellites used and auxiliary data, e.g. weather and animal movement data.
 
 ---

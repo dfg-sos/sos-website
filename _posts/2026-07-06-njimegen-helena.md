@@ -8,7 +8,8 @@ hero_height: is-small
 hero_darken: true
 tags: meeting
 hide_share_buttons: true
-category: blog
+category: news
+redirect_from: /blog/2026/07/06/njimegen-helena/
 summary: "In the first week of July, I visited project partners in the Netherlands to strengthen collaborations within the DFG SOS project and exchange ideas on animal movement ecology and Earth observation. At Radboud University in Nijmegen, I presented my PhD research and discussed movement-analysis methods with researchers working on GPS-tracked bird species. The visit continued with fieldwork at the Dutch Wadden Sea, where I joined the Birdeyes project in studying black-tailed godwits and spoonbills through ringing, monitoring, and GPS tracking. The trip provided valuable scientific exchange and inspired new perspectives on combining bird-based and satellite-based observations to better understand environmental change.
 "
 ---
