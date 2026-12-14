@@ -9,7 +9,8 @@ hero_height: is-small
 hero_darken: true
 tags: meeting
 hide_share_buttons: true
-category: blog
+category: news
+redirect_from: /blog/2025/09/17/keynote-talk/
 #summary: |-
 ---
 
