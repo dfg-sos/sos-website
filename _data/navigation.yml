@@ -2,6 +2,8 @@
   link: /team/
 - name: Publications
   link: /publications/
+- name: News
+  link: /news/
 - name: Research Areas & Subprojects
   link: /research
   dropdown:
@@ -23,5 +25,3 @@
       link: /research/hpc1
 - name: Gender Equality
   link: /equality/
-- name: News
-  link: /news/
