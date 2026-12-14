@@ -1,9 +1,6 @@
 ---
-title: Blog
+# The former blog has been merged into News; keep /blog/ working for old links.
 permalink: /blog/
-layout: blog
-hero_height: is-small
-pagination:
-  enabled: true
-  category: blog
+redirect_to: /news/
+sitemap: false
 ---

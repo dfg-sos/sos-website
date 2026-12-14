@@ -8,7 +8,8 @@ hero_height: is-small
 hero_darken: true
 tags: interview
 hide_share_buttons: true
-category: blog
+category: news
+redirect_from: /blog/2025/05/05/interview-terrabyte-herbst/
 #summary: |-
 #    Last week, our team had the privilege of hosting the kick-off meeting for our new DFG-funded research project Serverless Scientific Computing and Engineering for Earth Observation and Sustainability Research (SOS) at the stunning Umweltforschungsstation Schneefernerhaus. 
 ---

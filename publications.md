@@ -7,20 +7,20 @@ show_sidebar: false
 
 <div class="buttons has-addons" id="publication-switcher">
   <a class="button" href="#papers" data-target="papers">Papers</a>
-  <a class="button" href="#artifacts" data-target="artifacts">Artifacts</a>
   <a class="button" href="#talks" data-target="talks">Talks</a>
+  <a class="button" href="#artifacts" data-target="artifacts">Artifacts</a>
 </div>
 
 <div class="publication-section" id="pub-papers">
 {% bibliography --file papers --template scholartemplate --group_by year --group_order descending %}
 </div>
 
-<div class="publication-section" id="pub-artifacts">
-{% bibliography --file artifacts --template scholartemplate --group_by year --group_order descending %}
-</div>
-
 <div class="publication-section" id="pub-talks">
 {% bibliography --file talks --template scholartemplate --group_by year --group_order descending %}
+</div>
+
+<div class="publication-section" id="pub-artifacts">
+{% bibliography --file artifacts --template scholartemplate --group_by year --group_order descending %}
 </div>
 
 <script>

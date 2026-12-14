@@ -88,6 +88,12 @@ defaults:
       path: ""
     values:
       hero_height: is-small
+  -
+    scope:
+      path: ""
+      type: "posts"
+    values:
+      category: news
 
   # -
   #   scope:
