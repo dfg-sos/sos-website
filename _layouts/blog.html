@@ -4,17 +4,11 @@ layout: default
 {{ content }}
 
 <div class="columns is-multiline">
-    <div class="column is-12">
-        {% include pagination.html %}
-    </div>
-    {% for post in paginator.posts %}
-        <div class="column is-12">
-            {% include post-card.html %}
+    {% for post in site.posts %}
+        <div class="column is-half-tablet is-one-third-desktop">
+            {% include news-card.html words=40 %}
         </div>
     {% endfor %}
-    <div class="column is-12">
-        {% include pagination.html %}
-    </div>
     <div class="column is-12">
         {% include subscribe.html %}
     </div>

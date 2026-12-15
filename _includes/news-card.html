@@ -1,0 +1,21 @@
+{%- comment -%}
+  Compact news card. Expects `post`; optional `words` sets the teaser length.
+{%- endcomment -%}
+{% assign words = include.words | default: 28 %}
+<a class="news-card" href="{{ site.baseurl }}{{ post.url }}">
+    {% if post.image %}
+        <div class="news-card-image">
+            <img src="{{ post.image }}" alt="" loading="lazy">
+        </div>
+    {% endif %}
+    <div class="news-card-body">
+        <p class="news-card-date">{{ post.date | date: '%b %-d, %Y' }}</p>
+        <p class="news-card-title">{{ post.title }}</p>
+        {% if post.summary %}
+            {% assign teaser = post.summary %}
+        {% else %}
+            {% assign teaser = post.excerpt %}
+        {% endif %}
+        <p class="news-card-teaser">{{ teaser | strip_html | truncatewords: words }}</p>
+    </div>
+</a>
