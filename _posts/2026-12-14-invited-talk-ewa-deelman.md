@@ -19,8 +19,6 @@ We are delighted to welcome **Dr. Ewa Deelman** (University of Southern Californ
 - **Date:** Tuesday, January 26, 2027, 14:00
 - **Venue:** Room 0.001, Central Lecture Hall and Seminar Building (ZHSG/Z6), University of Würzburg
 
-![Dr. Ewa Deelman]({{ page.image }})
-
 ## Abstract
 
 Scientific workflow management systems support scalable, portable, and reproducible execution of complex scientific computations. However, workflow design, implementation, and debugging still require considerable expertise. Recent advances in AI provide new opportunities to assist scientists throughout the workflow lifecycle.
@@ -30,6 +28,8 @@ This talk presents our research on AI-assisted workflow construction, runtime pr
 The talk also introduces PegasusAI Studio, an open-source platform that integrates AI agents with existing workflow management and execution systems while preserving their security and accountability mechanisms. Using examples from scientific applications, the talk examines the capabilities and limitations of our approach and discusses how the methodologies and technologies developed within PegasusAI can be incorporated into other workflow management systems and distributed execution environments.
 
 ## About the Speaker
+
+![Dr. Ewa Deelman]({{ page.image }}){: width="220"}
 
 Dr. Ewa Deelman is a Research Professor of Computer Science at the University of Southern California and a Distinguished Principal Scientist and Research Director at USC’s Information Sciences Institute, where she leads the Science Automation Technologies Center. Her research focuses on scientific workflow planning and automation, resource management, and the efficient and reliable execution of scientific computations in distributed and high-performance computing environments. She leads the development of the Pegasus Workflow Management System, which supports computational science across a broad range of scientific disciplines. Her current research explores the integration of AI into the scientific workflow lifecycle and the development of intelligent, adaptive, and resilient cyberinfrastructure. She also directs CI Compass, the NSF-funded Cyberinfrastructure Center of Excellence supporting NSF Major and Mid-scale Research Infrastructures.
 
