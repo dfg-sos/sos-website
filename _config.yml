@@ -12,15 +12,6 @@ favicon: /favicon.png
 hide_share_buttons: true
 force_theme: light
 
-# paginate: 5
-# paginate_path: "/blog/page:num"
-pagination:
-   enabled: true
-   per_page: 5
-   sort_field: 'date'
-   sort_reverse: true
-   title: ':title'
-
 # Disqus Comments
 disqus:
   # Leave shortname blank to disable comments site-wide.
@@ -31,7 +22,6 @@ disqus:
 
 plugins:
   - jekyll-sitemap
-  - jekyll-paginate-v2
   - jekyll-feed
   - jekyll-seo-tag
   - kramdown-parser-gfm

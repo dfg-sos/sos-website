@@ -1,9 +1,8 @@
-<p class="title is-4" style="margin-bottom:1rem;">Latest News</p>
+<p class="title is-4 latest-news-heading">Latest News</p>
 
-<div>
+<div class="latest-news">
     {% for post in site.posts limit: 3 %}
-        <div class="column is-12 sidebar">
-            {% include post-card.html %}
-        </div>
+        {% include news-card.html %}
     {% endfor %}
+    <a class="latest-news-all" href="{{ site.baseurl }}/news/">All news &rarr;</a>
 </div>
